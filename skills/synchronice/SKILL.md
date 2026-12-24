@@ -1,9 +1,9 @@
 ---
-name: cross-computer-tool-sync
+name: synchronice
 description: 讓多台電腦的 Claude 擁有同一組 skill、plugin 與 MCP：盤點、比對、補裝、驗證。用於「同步工具到所有電腦」、「盤點兩台電腦的 skill 和 MCP」、「新電腦裝同一組工具」、"sync my Claude tools across computers"。
 ---
 
-# 跨電腦工具同步
+# Synchronice：跨電腦工具同步
 
 目標：每台電腦都有同一組工具，而且實際驗證過能用。依序做：定範圍、盤點、比對、補裝、驗證、記錄。
 
